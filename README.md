@@ -1,6 +1,6 @@
 ### Hi, I'm Bharath
 
-Full-stack and backend engineer in India. I build payments integrations, PostgreSQL backends and well-tested web apps, and I'm looking for a full-time software engineering role (Bengaluru, Hyderabad, Chennai or remote).
+Full-stack and backend engineer in India. I build payments integrations, PostgreSQL backends and well-tested web apps.
 
 **Projects**
 
